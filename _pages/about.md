@@ -217,7 +217,7 @@ Jingxiang Qu, **Yuan Gao**, Yuxu Lu, Wenyu Xu, Ryan Wen Liu <span class="author-
   <span class="publication-meta">arXiv 2025 <span class="publication-role">Co-first Author</span></span>
 - <span class="publication-title">[OceanFlow: Coherent Flow Matching for Probabilistic Ocean Modeling](https://arxiv.org/abs/2610.15518)</span>
   <span class="publication-authors">**Yuan Gao**, Fan Xu, Hao Wu, Xiaomeng Huang</span>
-  <span class="publication-meta">arXiv 2026 <span class="publication-role">Co-first Author</span></span>
+  <span class="publication-meta">arXiv 2026 <span class="publication-role">First Author</span></span>
 - <span class="publication-title">[NeuralOGCM: Differentiable Ocean Modeling with Learnable Physics](https://arxiv.org/abs/2512.11525)</span>
   <span class="publication-authors">Hao Wu, **Yuan Gao**, Fan Xu, Fan Zhang, Guangliang Liu, Yuxuan Liang, Xiaomeng Huang</span>
   <span class="publication-meta">arXiv 2025 <span class="publication-role">Co-first Author</span></span>
