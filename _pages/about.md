@@ -18,12 +18,13 @@ redirect_from:
 <header class="profile-intro" id="about-me">
 {% assign name_parts = site.author.name | split: '|' %}
 <h1 class="profile-title">{{ name_parts[0] | strip }}{% if name_parts.size > 1 %}<span lang="zh-CN">{{ name_parts[1] | strip }}</span>{% endif %}</h1>
-<p class="intro-lead">I am Yuan Gao, a Ph.D. student at Tsinghua University. My research focuses on (1) <strong>Embodied World Models &amp; Video Generation</strong>; (2) <strong>Scientific Machine Learning</strong>; and (3) <strong>Computer Vision</strong>. Broadly, my research aims to build intelligent systems that can understand, predict, and reason about the physical world across space, time, and modalities. I have published <strong>20+ papers</strong>, including <strong>7</strong> first/co-first/corresponding-author papers at <strong>ICML, NeurIPS, AAAI, KDD, and ECCV</strong>. <a class="citation-badge" href="{{ site.author.googlescholar }}" aria-label="Google Scholar citations"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/YuanGao-YG/google-scholar-stats/main/badge-citations.json&logo=google-scholar&logoColor=4285F4&style=flat-square" alt="Google Scholar Citations"></a> I also serve as a reviewer for ICLR, NeurIPS, ICML, CVPR, KDD, AAAI, ECCV, IEEE TMM, and IEEE TITS. <strong>I am actively seeking like-minded collaborators.</strong> If you are interested in my work, please feel free to contact me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>.</p>
+<p class="intro-lead">I am Yuan Gao, a Ph.D. student at Tsinghua University. My research focuses on (1) <strong>Embodied World Models &amp; Video Generation</strong>; (2) <strong>Computer Vision</strong>; and (3) <strong>Scientific Machine Learning</strong>. Broadly, my research aims to build intelligent systems that can understand, predict, and reason about the physical world across space, time, and modalities. I have published <strong>20+ papers</strong>, including <strong>8</strong> first/co-first/corresponding-author papers at <strong>ICLR, ICML, NeurIPS, AAAI, KDD, and ECCV</strong>. <a class="citation-badge" href="{{ site.author.googlescholar }}" aria-label="Google Scholar citations"><img src="https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/YuanGao-YG/google-scholar-stats/main/badge-citations.json&logo=google-scholar&logoColor=4285F4&style=flat-square" alt="Google Scholar Citations"></a> I also serve as a reviewer for ICLR, NeurIPS, ICML, CVPR, KDD, AAAI, ECCV, IEEE TMM, and IEEE TITS. <strong>I am actively seeking like-minded collaborators.</strong> If you are interested in my work, please feel free to contact me at <a href="mailto:{{ site.author.email }}">{{ site.author.email }}</a>.</p>
 </header>
 
 <h2 class="section-heading" id="-news">Latest News</h2>
 <ul class="news-list">
-  <li><time datetime="2026-09">2026.09</time><span>Two papers were accepted by <strong><a href="https://neurips.cc/">NeurIPS 2026</a></strong> (Co-first Author × 2).</span></li>
+<li><time datetime="2026-12">2026.12</time><span>One paper was accepted by <strong><a href="https://iclr.cc/">ICLR 2027</a></strong> (First Author).</span></li> 
+<li><time datetime="2026-09">2026.09</time><span>Two papers were accepted by <strong><a href="https://neurips.cc/">NeurIPS 2026</a></strong> (Co-first Author × 2).</span></li>
 <li><time datetime="2026-05">2026.05</time><span>Two papers were accepted by <strong><a href="https://kdd2026.kdd.org/">KDD 2026</a></strong> (Co-first Author × 1).</span></li>
 <li><time datetime="2026-05">2026.05</time><span>One paper was accepted by <strong><a href="https://icml.cc/">ICML 2026</a></strong> (Corresponding Author).</span></li>
 <li><time datetime="2025-11">2025.11</time><span>One paper was accepted by <strong><a href="https://aaai.org/conference/aaai/aaai-26/">AAAI 2026</a></strong> (First Author).</span></li>
@@ -35,7 +36,7 @@ redirect_from:
 <div class="publication-label"><h3>Representative Works</h3></div>
 
 
-<div class='paper-box'><div class='paper-box-image'><div><div class="badge">arXiv 2026</div><img src='papers/arXiv_InertialWorld/fig_main.jpg' alt="sym" width="100%"></div></div>
+<div class='paper-box'><div class='paper-box-image'><div><div class="badge">ICLR 2027</div><img src='papers/arXiv_InertialWorld/fig_main.jpg' alt="sym" width="100%"></div></div>
 <div class='paper-box-text' markdown="1">
 
 [Inertial Video World Models](https://arxiv.org/abs/2611.22314)
@@ -178,7 +179,7 @@ Jingxiang Qu, **Yuan Gao**, Yuxu Lu, Wenyu Xu, Ryan Wen Liu <span class="author-
 
 - <span class="publication-title">[Inertial Video World Models](https://arxiv.org/abs/2611.22314)</span>
   <span class="publication-authors">**Yuan Gao**, Fan Xu, Yu Guo, Yuxu Lu, Zhengru Fang, Hao Wu, Xiaomeng Huang</span>
-  <span class="publication-meta">arXiv 2026 <span class="publication-role">First Author</span></span>
+  <span class="publication-meta">ICLR 2027 <span class="publication-role">First Author</span></span>
 - <span class="publication-title">[RoboAlign-R1: Distilled Multimodal Reward Alignment for Robot Video World Models](https://arxiv.org/abs/2605.03821)</span>
   <span class="publication-authors">Hao Wu, Yuqi Li, **Yuan Gao**, Fan Xu, Fan Zhang, Kun Wang, Penghao Zhao, Qiufeng Wang, Yizhou Zhao, Weiyan Wang, Yingli Tian, Xian Wu, Xiaomeng Huang</span>
   <span class="publication-meta">NeurIPS 2026 <span class="publication-role">Co-first Author</span></span>
